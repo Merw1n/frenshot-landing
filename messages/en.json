@@ -1,0 +1,114 @@
+{
+  "metadata": {
+    "title": "Frenshot — predict, stake, earn",
+    "description": "Early access waitlist for Frenshot: social predictions, missions, and leaderboards."
+  },
+  "nav": {
+    "waitlist": "Waitlist",
+    "features": "Features",
+    "missions": "Missions",
+    "leaderboard": "Leaderboard",
+    "faq": "FAQ",
+    "brand": "Frenshot"
+  },
+  "hero": {
+    "badge": "Early access",
+    "title": "Predict the moment. Stake your take.",
+    "subtitle": "Join the waitlist for founding perks, referral rewards, and the first wave of missions.",
+    "tickerLabel": "Live activity"
+  },
+  "waitlist": {
+    "email": "Email",
+    "handle": "Handle (optional)",
+    "handlePlaceholder": "@username",
+    "submit": "Join waitlist",
+    "pending": "Submitting…",
+    "error": "Something went wrong. Try again."
+  },
+  "postSubmit": {
+    "title": "You’re in",
+    "positionLabel": "Your spot",
+    "tierBadge": "Founding",
+    "tierLabel": "Tier",
+    "referralLabel": "Your invite link",
+    "copy": "Copy",
+    "copied": "Copied",
+    "inviteHint": "Invite friends — early positions move faster when your crew joins."
+  },
+  "pillars": {
+    "title": "Three pillars",
+    "p1Title": "Fair odds",
+    "p1Body": "Transparent staking and consensus signals you can trace.",
+    "p2Title": "Missions that matter",
+    "p2Body": "Quest chains reward consistency, not one-off luck.",
+    "p3Title": "Built for creators",
+    "p3Body": "Profiles, clips, and reputation that travel with you."
+  },
+  "miniDemo": {
+    "title": "How it feels",
+    "step1Title": "Pick a take",
+    "step1Body": "Rate or predict on real moments as they unfold.",
+    "step2Title": "Stake with conviction",
+    "step2Body": "Back your call — rewards scale with accuracy.",
+    "step3Title": "Climb the board",
+    "step3Body": "SRP and seasonal missions keep it competitive."
+  },
+  "whyEarly": {
+    "title": "Why join early",
+    "b1": "Founding tier perks and seasonal boosts.",
+    "b2": "Referral credit for everyone you bring in.",
+    "b3": "First access to mission chains and limited drops."
+  },
+  "roadmap": {
+    "title": "Roadmap",
+    "q1": "Waitlist & founding cohort",
+    "q2": "Missions v1 + leaderboards",
+    "q3": "Staking depth + creator tools",
+    "q4": "Public launch polish"
+  },
+  "missionsPreview": {
+    "title": "Missions preview",
+    "card1": "Daily precision streak",
+    "card2": "Consensus hunter",
+    "card3": "Chain starter pack",
+    "mockNote": "Preview only — wired to backend later."
+  },
+  "leaderboardPreview": {
+    "title": "Leaderboard preview",
+    "colUser": "Predictor",
+    "colSrp": "SRP",
+    "mockA": "nova",
+    "mockB": "kite",
+    "mockC": "ripple"
+  },
+  "rating": {
+    "title": "Rating playground",
+    "consensusLabel": "Consensus",
+    "valueLabel": "Your rating",
+    "rewardLabel": "Reward"
+  },
+  "faq": {
+    "title": "FAQ",
+    "q1": "What is Frenshot?",
+    "a1": "A social prediction playground with missions, stakes, and reputation.",
+    "q2": "When does access open?",
+    "a2": "We’re onboarding in waves — waitlist members are first in line.",
+    "q3": "Is this financial advice?",
+    "a3": "No. It’s entertainment and skill-based play — know your local rules."
+  },
+  "finalCta": {
+    "title": "Ready when you are",
+    "body": "Lock your founding spot while the waitlist is open.",
+    "cta": "Jump to waitlist"
+  },
+  "footer": {
+    "rights": "© Frenshot. All rights reserved.",
+    "note": "Mock landing — backend integration TBD."
+  },
+  "ticker": {
+    "e1": "nova hit a 12-day streak",
+    "e2": "kite unlocked consensus hunter",
+    "e3": "ripple topped weekly SRP",
+    "e4": "100+ new founding signups today"
+  }
+}
