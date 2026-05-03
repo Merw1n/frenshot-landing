@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useId, useMemo, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { useTranslations } from "next-intl";
 import { ratingReward } from "@/lib/ratingFormula";
@@ -13,15 +13,19 @@ export function RatingPlayground({ consensus = DEFAULT_CONSENSUS }: Props) {
   const t = useTranslations("rating");
   const reduce = useReducedMotion();
   const [value, setValue] = useState(7.9);
+  const sliderId = useId();
   const reward = useMemo(() => ratingReward(value, consensus), [value, consensus]);
 
   const bar = (
     <div className="mt-6 space-y-2">
       <div className="flex justify-between text-sm text-[var(--muted)]">
-        <span>{t("valueLabel")}</span>
+        <label htmlFor={sliderId} className="cursor-pointer">
+          {t("sliderLabel")}
+        </label>
         <span className="tabular-nums text-[var(--foreground)]">{value.toFixed(1)}</span>
       </div>
       <input
+        id={sliderId}
         type="range"
         min={0}
         max={10}

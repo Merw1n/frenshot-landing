@@ -12,6 +12,7 @@ export type WaitlistSuccess = {
 export type WaitlistFailure = {
   ok: false;
   error?: string;
+  /** Values are translation key suffixes under `waitlist.errors.*` */
   fieldErrors?: Record<string, string[]>;
 };
 

@@ -3,6 +3,7 @@ import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { getPathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 
 const geistSans = Geist({
@@ -29,18 +30,37 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "metadata" });
   const title = t("title");
   const description = t("description");
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://frenshot.com";
+  const rawBase = process.env.NEXT_PUBLIC_SITE_URL ?? "https://frenshot.com";
+  const base = rawBase.replace(/\/$/, "");
+
+  const pathname = getPathname({ locale: locale as "en" | "ru", href: "/" });
+  const openGraphUrl = `${base}${pathname}`;
+
+  const enPath = getPathname({ locale: "en", href: "/" });
+  const ruPath = getPathname({ locale: "ru", href: "/" });
+  const defaultPath = getPathname({
+    locale: routing.defaultLocale,
+    href: "/",
+  });
 
   return {
     title,
     description,
+    alternates: {
+      canonical: openGraphUrl,
+      languages: {
+        en: `${base}${enPath}`,
+        ru: `${base}${ruPath}`,
+        "x-default": `${base}${defaultPath}`,
+      },
+    },
     openGraph: {
       title,
       description,
       locale: locale === "ru" ? "ru_RU" : "en_US",
       siteName: "Frenshot",
       type: "website",
-      url: siteUrl,
+      url: openGraphUrl,
     },
     twitter: {
       card: "summary_large_image",

@@ -19,11 +19,17 @@
   },
   "waitlist": {
     "email": "Email",
+    "emailPlaceholder": "you@example.com",
     "handle": "Handle (optional)",
     "handlePlaceholder": "@username",
     "submit": "Join waitlist",
     "pending": "Submitting…",
-    "error": "Something went wrong. Try again."
+    "error": "Something went wrong. Try again.",
+    "errors": {
+      "emailRequired": "Please enter your email.",
+      "invalidEmail": "Enter a valid email address.",
+      "handleInvalidChars": "Use letters, numbers, or underscore only."
+    }
   },
   "postSubmit": {
     "title": "You’re in",
@@ -33,6 +39,7 @@
     "referralLabel": "Your invite link",
     "copy": "Copy",
     "copied": "Copied",
+    "copyLinkAria": "Copy referral link",
     "inviteHint": "Invite friends — early positions move faster when your crew joins."
   },
   "pillars": {
@@ -84,7 +91,7 @@
   "rating": {
     "title": "Rating playground",
     "consensusLabel": "Consensus",
-    "valueLabel": "Your rating",
+    "sliderLabel": "Your rating",
     "rewardLabel": "Reward"
   },
   "faq": {

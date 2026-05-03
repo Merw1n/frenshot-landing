@@ -1,7 +1,21 @@
 import { z } from "zod";
 
+/** Machine-readable codes; mapped to `waitlist.errors.*` via next-intl (not user-facing). */
+export const waitlistIssueMessages = {
+  emailRequired: "emailRequired",
+  invalidEmail: "invalidEmail",
+  handleInvalidChars: "handleInvalidChars",
+} as const;
+
+export type WaitlistIssueMessage =
+  (typeof waitlistIssueMessages)[keyof typeof waitlistIssueMessages];
+
 export const waitlistSchema = z.object({
-  email: z.string().trim().min(1, "Required").email("Invalid email"),
+  email: z
+    .string()
+    .trim()
+    .min(1, { message: waitlistIssueMessages.emailRequired })
+    .email({ message: waitlistIssueMessages.invalidEmail }),
   handle: z.preprocess(
     (v) => {
       if (v === undefined || v === null || v === "") return undefined;
@@ -16,7 +30,9 @@ export const waitlistSchema = z.object({
           .string()
           .min(1)
           .max(32)
-          .regex(/^[a-zA-Z0-9_]+$/, "Use letters, numbers, underscore"),
+          .regex(/^[a-zA-Z0-9_]+$/, {
+            message: waitlistIssueMessages.handleInvalidChars,
+          }),
       ])
   ),
 });

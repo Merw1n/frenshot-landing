@@ -13,6 +13,7 @@ export function FaqSection() {
 
   const items = KEYS.map((k) => ({
     id: k,
+    panelId: `faq-panel-${k}`,
     q: t(`q${k}` as "q1"),
     a: t(`a${k}` as "a1"),
   }));
@@ -32,6 +33,8 @@ export function FaqSection() {
                 <button
                   type="button"
                   aria-expanded={isOpen}
+                  aria-controls={item.panelId}
+                  id={`faq-trigger-${item.id}`}
                   className="flex w-full items-center justify-between gap-4 px-4 py-4 text-left text-base font-medium text-[var(--foreground)]"
                   onClick={() => setOpen(isOpen ? null : item.id)}
                 >
@@ -40,7 +43,12 @@ export function FaqSection() {
                 </button>
                 {reduce ? (
                   isOpen ? (
-                    <div className="border-t border-[var(--border)] px-4 py-3 text-sm leading-relaxed text-[var(--muted)]">
+                    <div
+                      id={item.panelId}
+                      role="region"
+                      aria-labelledby={`faq-trigger-${item.id}`}
+                      className="border-t border-[var(--border)] px-4 py-3 text-sm leading-relaxed text-[var(--muted)]"
+                    >
                       {item.a}
                     </div>
                   ) : null
@@ -49,6 +57,9 @@ export function FaqSection() {
                     {isOpen ? (
                       <motion.div
                         key="c"
+                        id={item.panelId}
+                        role="region"
+                        aria-labelledby={`faq-trigger-${item.id}`}
                         initial={{ height: 0, opacity: 0 }}
                         animate={{ height: "auto", opacity: 1 }}
                         exit={{ height: 0, opacity: 0 }}

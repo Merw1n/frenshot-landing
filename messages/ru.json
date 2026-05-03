@@ -19,11 +19,17 @@
   },
   "waitlist": {
     "email": "Email",
+    "emailPlaceholder": "you@example.com",
     "handle": "Ник (необязательно)",
     "handlePlaceholder": "@username",
     "submit": "Встать в лист",
     "pending": "Отправка…",
-    "error": "Не вышло. Попробуйте ещё раз."
+    "error": "Не вышло. Попробуйте ещё раз.",
+    "errors": {
+      "emailRequired": "Укажите email.",
+      "invalidEmail": "Введите корректный адрес email.",
+      "handleInvalidChars": "Только буквы, цифры и знак подчёркивания."
+    }
   },
   "postSubmit": {
     "title": "Вы с нами",
@@ -33,6 +39,7 @@
     "referralLabel": "Ваша ссылка",
     "copy": "Копировать",
     "copied": "Скопировано",
+    "copyLinkAria": "Скопировать реферальную ссылку",
     "inviteHint": "Зовите друзей — очередь движется быстрее, когда приходят ваши."
   },
   "pillars": {
@@ -84,7 +91,7 @@
   "rating": {
     "title": "Песочница рейтинга",
     "consensusLabel": "Консенсус",
-    "valueLabel": "Ваша оценка",
+    "sliderLabel": "Ваша оценка",
     "rewardLabel": "Награда"
   },
   "faq": {
