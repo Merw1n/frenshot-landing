@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 
 const socialLinks = [
@@ -60,7 +61,7 @@ export async function Footer() {
         <div className="grid grid-cols-1 gap-10 py-14 md:grid-cols-3">
           {/* Brand column */}
           <div className="flex flex-col gap-4">
-            <a
+            <Link
               href="/"
               aria-label="Frenshot — home"
               className="flex items-center gap-2.5 w-fit group"
@@ -77,7 +78,7 @@ export async function Footer() {
               <span className="text-xl font-bold tracking-tight bg-gradient-to-r from-[#B87EFF] to-[#00E2E2] bg-clip-text text-transparent">
                 Frenshot
               </span>
-            </a>
+            </Link>
             <p className="text-sm leading-relaxed text-[#A0A0AE] max-w-[260px]">
               {t("tagline")}
             </p>
