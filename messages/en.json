@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "Frenshot — predict, stake, earn",
-    "description": "Early access waitlist for Frenshot: social predictions, missions, and leaderboards."
+    "title": "Frenshot — Predict, stake, earn FREN",
+    "description": "Join the early-access waitlist for Frenshot: rate photos, stake on consensus, climb SRP leaderboards, and earn FREN through missions."
   },
   "nav": {
     "waitlist": "Waitlist",
@@ -12,27 +12,40 @@
     "brand": "Frenshot"
   },
   "hero": {
-    "badge": "Early access",
+    "badge": "Photo-first predictions",
     "title": "Predict the moment. Stake your take.",
-    "subtitle": "Join the waitlist for founding perks, referral rewards, and the first wave of missions.",
-    "tickerLabel": "Live activity"
+    "headlineLine1": "Rate photos.",
+    "headlineLine2": "Predict winners.",
+    "headlineLine3": "Earn FREN.",
+    "subtitle": "Join the waitlist for founding perks, referral rewards, and the first mission drops.",
+    "subheadLaunch": "Launch window: Q3. The first 1,000 curators get 500 FREN and the Founding badge.",
+    "tickerLabel": "Live activity",
+    "ctaWaitlist": "Reserve my spot"
   },
   "waitlist": {
     "email": "Email",
     "emailPlaceholder": "you@example.com",
-    "handle": "Handle (optional)",
-    "handlePlaceholder": "@username",
-    "submit": "Join waitlist",
+    "username": "Username (optional)",
+    "usernamePlaceholder": "@username",
+    "submit": "Join the waitlist",
     "pending": "Submitting…",
     "error": "Something went wrong. Try again.",
     "errors": {
       "emailRequired": "Please enter your email.",
       "invalidEmail": "Enter a valid email address.",
-      "handleInvalidChars": "Use letters, numbers, or underscore only."
+      "handleInvalidChars": "Use letters, numbers, or underscores only.",
+      "apiUnavailable": "We couldn't reach the server. Try again in a moment."
     }
   },
+  "waitlistModal": {
+    "ariaDialog": "Join the Frenshot waitlist",
+    "ariaClose": "Close dialog",
+    "headerEyebrow": "Early access",
+    "headerTitle": "Reserve your spot",
+    "headerBody": "The first 1,000 curators get 500 FREN and the Founding badge."
+  },
   "postSubmit": {
-    "title": "You’re in",
+    "title": "You're in",
     "positionLabel": "Your spot",
     "tierBadge": "Founding",
     "tierLabel": "Tier",
@@ -40,45 +53,101 @@
     "copy": "Copy",
     "copied": "Copied",
     "copyLinkAria": "Copy referral link",
-    "inviteHint": "Invite friends — early positions move faster when your crew joins."
+    "inviteHint": "Invite friends—your position moves faster when people join through your link.",
+    "tierGenesis": "Genesis",
+    "tierStandard": "Standard",
+    "shareBody": "I reserved a spot on Frenshot—join with my invite: {code}",
+    "shareXAria": "Share on X",
+    "shareTgAria": "Share on Telegram",
+    "shareWaAria": "Share on WhatsApp",
+    "notifyHint": "We'll email you when your wave opens. Until then, your spot is locked.",
+    "statusLive": "Waitlist open · accepting sign-ups"
   },
   "pillars": {
-    "title": "Three pillars",
-    "p1Title": "Fair odds",
-    "p1Body": "Transparent staking and consensus signals you can trace.",
-    "p2Title": "Missions that matter",
-    "p2Body": "Quest chains reward consistency, not one-off luck.",
-    "p3Title": "Built for creators",
-    "p3Body": "Profiles, clips, and reputation that travel with you."
+    "title": "Why Frenshot",
+    "p1Title": "Odds you can read",
+    "p1Body": "Stakes and consensus are visible on the posts you care about—no black box.",
+    "p2Title": "Missions that reward consistency",
+    "p2Body": "Chains and streaks favor showing up—not one lucky swing.",
+    "p3Title": "Built with creators in mind",
+    "p3Body": "Profiles, clips, and reputation follow you—not the algorithm du jour."
   },
   "miniDemo": {
-    "title": "How it feels",
-    "step1Title": "Pick a take",
-    "step1Body": "Rate or predict on real moments as they unfold.",
-    "step2Title": "Stake with conviction",
-    "step2Body": "Back your call — rewards scale with accuracy.",
-    "step3Title": "Climb the board",
-    "step3Body": "SRP and seasonal missions keep it competitive."
+    "title": "How a session flows",
+    "step1Title": "Pick your read",
+    "step1Body": "Rate moments or predict how the crowd will lean—live, as feeds move.",
+    "step2Title": "Stake behind it",
+    "step2Body": "Put FREN on your call—payout scales when consensus lines up.",
+    "step3Title": "Climb SRP",
+    "step3Body": "Accuracy feeds your reputation, missions, and seasonal leaderboards."
   },
   "whyEarly": {
     "title": "Why join early",
-    "b1": "Founding tier perks and seasonal boosts.",
-    "b2": "Referral credit for everyone you bring in.",
-    "b3": "First access to mission chains and limited drops."
+    "b1": "Founding-tier perks plus seasonal boosts.",
+    "b2": "Referral credit for everyone you invite.",
+    "b3": "First access to mission chains and limited drops.",
+    "frenTitle": "500 FREN starter bag",
+    "frenBody": "Credited on day one—enough to learn stakes without grinding from zero.",
+    "sbtTitle": "Founding Curator SBT",
+    "sbtBody": "A soulbound badge that proves you were here first. Permanent and non-transferable.",
+    "accessTitle": "Two-week early access",
+    "accessBody": "Genesis members unlock the full app two weeks ahead of public launch.",
+    "discordTitle": "Private Discord",
+    "discordBody": "Talk directly with the team—shape features and hear updates before the feed does."
   },
   "roadmap": {
     "title": "Roadmap",
-    "q1": "Waitlist & founding cohort",
-    "q2": "Missions v1 + leaderboards",
-    "q3": "Staking depth + creator tools",
-    "q4": "Public launch polish"
+    "subtitle": "From waitlist to public launch—here's where we're headed.",
+    "waitlist": {
+      "label": "Waitlist open",
+      "body": "Sign up, grab your referral link, and lock in founding perks."
+    },
+    "genesis": {
+      "label": "Genesis access",
+      "body": "First 500 members get full app access plus the Genesis SBT badge."
+    },
+    "founding": {
+      "label": "Founding access",
+      "body": "The next 500 curators onboard with Founding-tier rewards."
+    },
+    "launch": {
+      "label": "Public launch",
+      "body": "Open signup—missions, stakes, and leaderboards go wide."
+    },
+    "status": {
+      "done": "Done",
+      "active": "Active",
+      "upcoming": "Upcoming"
+    }
   },
   "missionsPreview": {
-    "title": "Missions preview",
-    "card1": "Daily precision streak",
-    "card2": "Consensus hunter",
-    "card3": "Chain starter pack",
-    "mockNote": "Preview only — wired to backend later."
+    "badge": "Mission system",
+    "title": "Earn while you play",
+    "subtitle": "Daily objectives, chained quests, and session rewards—you stack FREN for showing up aligned with the crowd.",
+    "progressLabel": "Progress",
+    "percentDone": "{pct}% complete",
+    "missionNav": "Mission {n}",
+    "mockNote": "Preview only—the live board will sync with our backend.",
+    "card1": {
+      "title": "Daily precision streak",
+      "desc": "Rate five posts within the consensus band, three days straight.",
+      "type": "Daily"
+    },
+    "card2": {
+      "title": "Consensus hunter",
+      "desc": "Land within 0.5 of community consensus on seven different posts.",
+      "type": "Weekly"
+    },
+    "card3": {
+      "title": "Chain: First Curator",
+      "desc": "Finish three chained tasks to unlock the Founding Curator badge.",
+      "type": "Chain"
+    },
+    "card4": {
+      "title": "Top rater event",
+      "desc": "Finish in the top 10% of weekly raters during the launch window.",
+      "type": "Event"
+    }
   },
   "leaderboardPreview": {
     "title": "Leaderboard preview",
@@ -90,32 +159,98 @@
   },
   "rating": {
     "title": "Rating playground",
+    "playgroundStats": "Your call: {predicted} · Crowd: {consensus} · Reward: +{reward} FREN",
+    "sliderAria": "Rating from zero to ten, step zero point one",
     "consensusLabel": "Consensus",
     "sliderLabel": "Your rating",
     "rewardLabel": "Reward"
   },
   "faq": {
+    "eyebrow": "Questions",
+    "intro": "What waitlist members ask before they reserve a spot.",
     "title": "FAQ",
+    "ctaRich": "Still curious? <link>Join the waitlist</link> — we read every reply.",
     "q1": "What is Frenshot?",
-    "a1": "A social prediction playground with missions, stakes, and reputation.",
-    "q2": "When does access open?",
-    "a2": "We’re onboarding in waves — waitlist members are first in line.",
-    "q3": "Is this financial advice?",
-    "a3": "No. It’s entertainment and skill-based play — know your local rules."
+    "a1": "A social playground for rating photos and predicting how the crowd will lean—missions and stakes reward accuracy, while SRP (Social Reputation Points) tracks your reputation over time.",
+    "q2": "When do I get access?",
+    "a2": "We're onboarding in waves. Waitlisted members go first; Genesis tier (spots 1–500) enters the full app two weeks before public launch.",
+    "q3": "Is this investment or financial advice?",
+    "a3": "No. Frenshot is entertainment and skill-based play. FREN is an in-app reward currency—not a regulated financial product. Check what's allowed where you live.",
+    "q4": "What is FREN?",
+    "a4": "The points you earn for accurate predictions, successful stakes, and completed missions. It powers perks and progression inside Frenshot; it isn't a transferable crypto token.",
+    "q5": "How does staking work?",
+    "a5": "Pick a post, commit to an outcome, and stake FREN. When consensus matches your call, you earn—your accuracy multiplier scales the payout.",
+    "q6": "What is SRP?",
+    "a6": "Social Reputation Points measure prediction accuracy across sessions. Higher SRP unlocks harder missions, richer reward tiers, and a badge on your profile other players recognize.",
+    "q7": "How do mission chains work?",
+    "a7": "Chains are linked daily-ish objectives. Finish them in order for bonus FREN, rare badges, and seasonal leaderboard boosts—break the streak and that chain resets.",
+    "q8": "Can I lose FREN from staking?",
+    "a8": "Yes. A miss costs part of what you staked. Risk is capped per stake, and the boards favor accuracy over YOLO bets—stake when you mean it."
   },
   "finalCta": {
-    "title": "Ready when you are",
-    "body": "Lock your founding spot while the waitlist is open.",
-    "cta": "Jump to waitlist"
+    "eyebrow": "Early access",
+    "title": "Your taste is on the record. Save your place.",
+    "body": "While the waitlist is open, claim a founding spot—the first 1,000 curators receive 500 FREN and the Founding badge."
+  },
+  "futureFeatures": {
+    "badge": "After launch",
+    "title": "What's next on the roadmap",
+    "subtitle": "We're building the full social prediction loop. Here's what we're designing past public launch—priorities can shift with community input.",
+    "chip": "Post-launch",
+    "note": "Features may change. Join the waitlist to vote with your feedback.",
+    "snft": {
+      "title": "Social NFTs (sNFT)",
+      "body": "Mint standout shots as social collectibles—rarity tied to real community consensus."
+    },
+    "squads": {
+      "title": "Squad battles",
+      "body": "Form squads up to five and run team prediction wars against rival crews."
+    },
+    "seasonal": {
+      "title": "Seasonal events",
+      "body": "Limited-time ladders with exclusive missions, boards, and drop-only rewards."
+    },
+    "pvp": {
+      "title": "PVP rating battles",
+      "body": "Challenge someone head-to-head—wins climb a ranked ladder and pay out bragging rights plus points."
+    },
+    "thematic": {
+      "title": "Thematic nights",
+      "body": "Community-chosen lanes—sport, art, drops—with bonus SRP multipliers."
+    },
+    "guilds": {
+      "title": "Guilds & alliances",
+      "body": "Long-term factions with guild XP, shared treasuries, and co-op missions."
+    },
+    "streakBoosts": {
+      "title": "Streak boosts",
+      "body": "Daily and weekly multipliers stack while you're consistent—skip a beat and the chain resets."
+    },
+    "starCreators": {
+      "title": "Star creators",
+      "body": "Spotlight placements with beefier staking pools and mission drops tuned for superfans."
+    },
+    "multiLayer": {
+      "title": "Multi-layer stakes",
+      "body": "Layer multiple positions on one post—hedge a hot take or double down with clearer risk."
+    },
+    "globalEvents": {
+      "title": "Global events",
+      "body": "Platform-wide moments where every active player chases one shared prize pool."
+    }
   },
   "footer": {
-    "rights": "© Frenshot. All rights reserved.",
-    "note": "Mock landing — backend integration TBD."
+    "rights": "All rights reserved.",
+    "note": "FREN is an in-app reward currency, not an investment product.",
+    "tagline": "Rate photos, predict the crowd, and earn FREN while your reputation stacks on-chain.",
+    "navTitle": "Navigate",
+    "earlyAccessTitle": "Early access",
+    "earlyAccessBody": "The first 1,000 curators get 500 FREN and the Founding badge—claim your slot while the waitlist is open."
   },
   "ticker": {
-    "e1": "nova hit a 12-day streak",
-    "e2": "kite unlocked consensus hunter",
-    "e3": "ripple topped weekly SRP",
-    "e4": "100+ new founding signups today"
+    "e1": "Another midnight ship—we're polishing the prediction engine.",
+    "e2": "Consensus simulator finally stopped arguing with itself.",
+    "e3": "Your 500 FREN bag is packed and impatient.",
+    "e4": "Launch countdown creeping toward zero—with consent."
   }
 }

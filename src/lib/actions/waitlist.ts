@@ -1,6 +1,7 @@
 "use server";
 
 import { waitlistSchema } from "@/lib/waitlistSchema";
+import { isApiConfigured, postWaitlistToApi } from "@/lib/waitlistApi";
 
 export type WaitlistSuccess = {
   ok: true;
@@ -12,18 +13,25 @@ export type WaitlistSuccess = {
 export type WaitlistFailure = {
   ok: false;
   error?: string;
+  errorCode?: "apiUnavailable";
   /** Values are translation key suffixes under `waitlist.errors.*` */
   fieldErrors?: Record<string, string[]>;
 };
 
 export type WaitlistResult = WaitlistSuccess | WaitlistFailure;
 
-/**
- * MOCK: replace with API call to frenshot_be waitlist endpoint.
- */
+function mockSuccess(): WaitlistSuccess {
+  return {
+    ok: true,
+    position: 1247,
+    tier: "FOUNDING",
+    referralCode: "DEMO123",
+  };
+}
+
 export async function submitWaitlist(
   _prev: WaitlistResult | null,
-  formData: FormData
+  formData: FormData,
 ): Promise<WaitlistResult> {
   const raw = {
     email: String(formData.get("email") ?? ""),
@@ -41,12 +49,40 @@ export async function submitWaitlist(
     };
   }
 
-  await new Promise((r) => setTimeout(r, 300));
+  const referralRaw = formData.get("referralCode");
+  const referralCode =
+    typeof referralRaw === "string" && referralRaw.trim().length > 0
+      ? referralRaw.trim()
+      : undefined;
+
+  const sourceRaw = formData.get("source");
+  const source =
+    typeof sourceRaw === "string" && sourceRaw.trim().length > 0
+      ? sourceRaw.trim().slice(0, 64)
+      : undefined;
+
+  if (!isApiConfigured()) {
+    await new Promise((r) => setTimeout(r, 300));
+    return mockSuccess();
+  }
+
+  const api = await postWaitlistToApi(parsed.data, referralCode, source);
+
+  if (!api.ok) {
+    return {
+      ok: false,
+      errorCode: "apiUnavailable",
+      error:
+        api.status >= 400 && api.status < 500
+          ? undefined
+          : `waitlist_http_${api.status}`,
+    };
+  }
 
   return {
     ok: true,
-    position: 1247,
-    tier: "FOUNDING",
-    referralCode: "DEMO123",
+    position: api.data.position,
+    tier: api.data.tier,
+    referralCode: api.data.referralCode,
   };
 }
